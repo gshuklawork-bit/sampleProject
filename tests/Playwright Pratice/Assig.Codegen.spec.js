@@ -1,12 +1,20 @@
 import { test, expect } from '@playwright/test';
 
-test('test', async ({ page }) => {
-  await page.goto('https://rahulshettyacademy.com/client/#/dashboard/dash');
+const email = process.env.PLAYWRIGHT_TEST_EMAIL;
+const password = process.env.PLAYWRIGHT_TEST_PASSWORD;
+
+test('logs in and adds the first product to the cart', async ({ page }) => {
+  test.skip(
+    !email || !password,
+    'Set PLAYWRIGHT_TEST_EMAIL and PLAYWRIGHT_TEST_PASSWORD to run this test.'
+  );
+
   await page.goto('https://rahulshettyacademy.com/client/#/auth/login');
-  await page.getByRole('textbox', { name: 'email@example.com' }).click();
-  await page.getByRole('textbox', { name: 'email@example.com' }).fill('g.shukla.work@gmail.com');
-  await page.getByRole('textbox', { name: 'enter your passsword' }).click();
-  await page.getByRole('textbox', { name: 'enter your passsword' }).fill('Test@123');
+  await page.getByPlaceholder('email@example.com').fill(email);
+  await page.getByPlaceholder('enter your passsword').fill(password);
   await page.getByRole('button', { name: 'Login' }).click();
-  await page.getByRole('button', { name: ' Add To Cart' }).first().click();
+
+  const addToCartButton = page.getByRole('button', { name: /Add To Cart/i }).first();
+  await expect(addToCartButton).toBeVisible();
+  await addToCartButton.click();
 });

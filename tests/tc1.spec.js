@@ -6,7 +6,7 @@ test ( 'tc1' , async ({page}) =>
 
 
   {
-      await page.goto("www.google.com")
+      await page.goto("https://www.google.com")
 
     }
 

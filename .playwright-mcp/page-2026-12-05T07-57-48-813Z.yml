@@ -1,0 +1,426 @@
+- generic [ref=e5]:
+  - banner [ref=e6]:
+    - navigation "Main" [ref=e7]:
+      - generic [ref=e8]:
+        - link "Atlassian logo" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img "Atlassian" [ref=e11]
+        - generic [ref=e15]:
+          - generic [ref=e17]:
+            - link "Skip to content" [ref=e18] [cursor=pointer]:
+              - /url: "#content"
+            - link "Jira" [ref=e19] [cursor=pointer]:
+              - /url: /software/jira
+              - img "Jira" [ref=e21]
+          - generic [ref=e29]:
+            - generic [ref=e31]:
+              - search [ref=e33]:
+                - button "search" [ref=e34] [cursor=pointer]
+              - link "Sign in" [ref=e42] [cursor=pointer]:
+                - /url: https://id.atlassian.com/login?continue=https%3A%2F%2Fwww.atlassian.com%2Fgateway%2Fapi%2Fstart%2Fauthredirect%3Fcontinue%3Dhttps%3A%2F%2Fwww.atlassian.com%2Fsoftware%2Fjira%3FdisableOptimizely%3Dtrue%26anchor%3Dnull%26mlTemplateIds%3D%255B%255D&application=wac--ic
+              - link "Get it free" [ref=e45] [cursor=pointer]:
+                - /url: /try/cloud/signup?bundle=jira-software&edition=free
+            - button "Toggle Menu" [ref=e47]
+  - main [ref=e53]:
+    - generic [ref=e55]:
+      - generic [ref=e59]:
+        - generic [ref=e63]:
+          - heading "Turn plans into agent-ready tasks" [level=1] [ref=e65]
+          - paragraph [ref=e68]: Then build. Orchestrate work across your team and agents, with complete context.
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Work email
+              - generic [ref=e77]:
+                - textbox "Work email" [ref=e78]:
+                  - /placeholder: you@company.com
+                - generic [ref=e79]: Use a work email to find teammates and get access to Rovo AI
+            - button "Sign up" [ref=e80]
+          - generic [ref=e81]: Or continue with
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - link "sign up with Google" [ref=e88] [cursor=pointer]:
+                - generic [ref=e94]: Google
+      - generic [ref=e99]:
+        - generic [aria-hidden] [ref=e100]: Video not supported.
+        - button "Play video" [ref=e102] [cursor=pointer]
+      - generic [ref=e107]:
+        - paragraph [ref=e111]: 85% of Fortune 500 companies use Atlassian products
+        - list [ref=e115]:
+          - listitem [ref=e116]:
+            - img "Databricks" [ref=e117]
+          - listitem [ref=e118]:
+            - img "Canva" [ref=e119]
+          - listitem [ref=e120]:
+            - img "Reddit" [ref=e121]
+          - listitem [ref=e122]:
+            - img "Cisco" [ref=e123]
+          - listitem [ref=e124]:
+            - img "Rippling" [ref=e125]
+          - listitem [ref=e126]:
+            - img "Roblox" [ref=e127]
+          - listitem [ref=e128]:
+            - img "Dropbox" [ref=e129]
+    - generic [ref=e134]:
+      - generic [ref=e135]:
+        - generic [ref=e139]:
+          - generic [ref=e140]: Jira for the AI era
+          - generic [ref=e142]: ">"
+        - generic [ref=e148]:
+          - paragraph [ref=e150]: Works with
+          - list [ref=e151]:
+            - listitem [ref=e152]:
+              - img "Claude" [ref=e153]
+            - listitem [ref=e154]:
+              - img "Cursor" [ref=e155]
+            - listitem [ref=e156]:
+              - img "Codex" [ref=e157]
+            - listitem [ref=e158]:
+              - img "GitHub Copilot" [ref=e159]
+            - listitem [ref=e160]:
+              - img "Any MCP Agent" [ref=e161]
+      - generic [ref=e162]:
+        - generic [ref=e167]:
+          - heading "Embed agents in your existing workflow" [level=3] [ref=e168]
+          - paragraph [ref=e169]: Assign work to your favorite coding agent from Jira or bring context to your AI stack with our MCP and CLI.
+        - generic [ref=e174]:
+          - heading "Teamwork Graph CLI" [level=3] [ref=e175]
+          - paragraph [ref=e176]: Give AI coding agents terminal access to your Teamwork Graph so they can move from context to action.
+        - generic [ref=e181]:
+          - heading "Scale AI responsibly" [level=3] [ref=e182]
+          - paragraph [ref=e183]: Stay in control with an audit trail that keeps teams and agents moving faster and in the same direction.
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - generic [ref=e189]:
+          - heading "Every team works better in Jira" [level=2] [ref=e190]
+          - paragraph [ref=e191]: Bring design, marketing, HR, operations, and engineering into one shared place to plan work, track progress, and move faster together.
+        - link "Get started for free" [ref=e194] [cursor=pointer]:
+          - /url: /try/cloud/signup?
+      - img "Teams collaborating cross-functionally in Jira" [ref=e198]
+    - generic [ref=e200]:
+      - generic [ref=e206]:
+        - heading "More than project management" [level=2] [ref=e207]
+        - paragraph [ref=e208]: Turn your system of record into a system of action. Every Jira plan comes with the AI tools you need to activate your team, where ever they work.
+      - generic [ref=e209]:
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - heading "Teamwork Graph" [level=3] [ref=e214]
+            - paragraph [ref=e215]: Better context = fewer tokens. Connect Atlassian’s context graph, the Teamwork Graph to your entire stack and deliver context to your favorite AI tools via the MCP or CLI.
+          - link "Explore Teamwork Graph Teamwork Graph" [ref=e218] [cursor=pointer]:
+            - /url: /platform/teamwork-graph
+            - generic [ref=e219]: Explore Teamwork Graph
+        - generic [ref=e224]:
+          - generic [ref=e225]:
+            - heading "AI Search" [level=3] [ref=e226]
+            - paragraph [ref=e227]: Use enterprise search to find anything across Jira, Confluence, and any connected app from a single search bar. Get real answers, not just a list of links.
+          - link "Explore Teamwork Graph AI Search" [ref=e230] [cursor=pointer]:
+            - /url: /software/rovo/features
+            - generic [ref=e231]: Explore Teamwork Graph
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - heading "Rovo" [level=3] [ref=e238]
+            - paragraph [ref=e239]: AI teammates that join your work to research, draft, and take action across your tools — right inside Jira, ready when you are.
+          - link "Meet Rovo Rovo" [ref=e242] [cursor=pointer]:
+            - /url: /software/jira/ai
+            - generic [ref=e243]: Meet Rovo
+    - generic [ref=e248]:
+      - generic [ref=e251]:
+        - heading "Trusted by teams big and small" [level=2] [ref=e252]
+        - paragraph [ref=e253]: Teams of all types turn teamwork into results with Jira.
+      - generic [ref=e256]:
+        - generic [ref=e257]:
+          - term [ref=e258]: 300,000+
+          - definition [ref=e259]: companies power team collaboration with Atlassian
+        - generic [ref=e260]:
+          - term [ref=e261]: 200+
+          - definition [ref=e262]: countries and territories have companies that use Atlassian
+        - generic [ref=e263]:
+          - term [ref=e264]: 85%
+          - definition [ref=e265]: of Fortune 500 companies use Atlassian products
+      - link "Read all stories" [ref=e268] [cursor=pointer]:
+        - /url: /customers
+    - generic [ref=e273]:
+      - group "Gallery navigation" [ref=e276]:
+        - button "Previous slide" [ref=e277] [cursor=pointer]
+        - button "Next slide" [ref=e280] [cursor=pointer]
+      - generic [ref=e284]:
+        - article [ref=e286]:
+          - generic [ref=e287]:
+            - img "Lendi Group logo" [ref=e289]
+            - paragraph [ref=e292]: Agents in Jira raise the floor for what every team can do. You don't need to be an engineer or an AI expert. If you work in Jira, you get access to the same agentic patterns and automations. That's the real power—capability becomes a property of the system, not just the individual.”
+            - paragraph [ref=e293]: MATTHEW HARGREAVES, Head of Product Delivery and Automation
+            - link "Read Story MATTHEW HARGREAVES, Head of Product Delivery and Automation" [ref=e296] [cursor=pointer]:
+              - /url: /customers/lendi-group
+              - generic [ref=e297]: Read Story
+          - generic [ref=e300]:
+            - img "Matthew Hargreaves headshot"
+        - article [ref=e302]:
+          - generic [ref=e303]:
+            - img "Reddit logo" [ref=e305]
+            - paragraph [ref=e308]: Our whole dev pipeline and planning process runs through [Jira]. It's driving a lot of the business.”
+            - paragraph [ref=e309]: MATT CHESTER, Senior System Engineer
+            - link "Read Story MATT CHESTER, Senior System Engineer" [ref=e312] [cursor=pointer]:
+              - /url: /customers/reddit
+              - generic [ref=e313]: Read Story
+          - generic [ref=e316]:
+            - img "Matt Chester headshot"
+        - generic [ref=e318]:
+          - img "Trivago" [ref=e319]
+          - generic [ref=e320]:
+            - generic [ref=e321]: "200"
+            - paragraph [ref=e323]: hours saved by Legal each year with Rovo agents
+        - article [ref=e325]:
+          - generic [ref=e326]:
+            - img "Roblox logo" [ref=e328]
+            - paragraph [ref=e331]: "[Jira] makes life easier. [We] can spend time on adding value, not busywork.”"
+            - paragraph [ref=e332]: JOE COTANT, Senior Technical Program Manager
+            - link "Read Story JOE COTANT, Senior Technical Program Manager" [ref=e335] [cursor=pointer]:
+              - /url: /customers/roblox
+              - generic [ref=e336]: Read Story
+          - generic [ref=e339]:
+            - img "Joe Cotant headshot"
+        - article [ref=e341]:
+          - generic [ref=e342]:
+            - img "Lumen logo" [ref=e344]
+            - paragraph [ref=e347]: Jira helps our teams stay connected. Plans gives us a single source of truth where we can plan and track different projects across different teams. This brings our non-IT teams into the fold and creates greater visibility and transparency of everyone's work.”
+            - paragraph [ref=e348]: ROB MULVANEY, Sr. Manager - Agile Transformation Office
+            - link "Read Story ROB MULVANEY, Sr. Manager - Agile Transformation Office" [ref=e351] [cursor=pointer]:
+              - /url: /customers/lumen
+              - generic [ref=e352]: Read Story
+          - generic [ref=e355]:
+            - img "Rob Mulvaney headshot"
+        - article [ref=e357]:
+          - generic [ref=e358]:
+            - img "ServiceRocket logo" [ref=e360]
+            - paragraph [ref=e363]: Marketing teams manage their work as sprints in Jira. Sprints aren't just for technical teams – they're for marketing and business teams too.”
+            - paragraph [ref=e364]: SARAH BROWN, Vice President of Marketing
+            - link "Read Story SARAH BROWN, Vice President of Marketing" [ref=e367] [cursor=pointer]:
+              - /url: /customers/servicerocket
+              - generic [ref=e368]: Read Story
+          - generic [ref=e371]:
+            - img "Sarah Brown headshot"
+        - article [ref=e373]:
+          - generic [ref=e374]:
+            - img "DHCS logo" [ref=e376]
+            - paragraph [ref=e379]: One project took 18 months to get up and running. After adopting Atlassian and learning more valuable ways to use the tools, the next one took six months. By tracking everything in Jira and all of our dev tools, we reduced the cost to get the team set up and deliver the product from $2.8 million to $600,000.”
+            - paragraph [ref=e380]: RYAN MOSLEY, Chief of Factory & Engineering Modernization
+            - link "Read Story RYAN MOSLEY, Chief of Factory & Engineering Modernization" [ref=e383] [cursor=pointer]:
+              - /url: /customers/dhcs
+              - generic [ref=e384]: Read Story
+          - generic [ref=e387]:
+            - img "Ryan Mosley headshot"
+    - generic [ref=e389]:
+      - generic [ref=e393]:
+        - heading "Discover the latest for Jira" [level=2] [ref=e394]
+        - paragraph [ref=e395]: We’re shipping fast. Stay up-to-date on our latest innovations.
+      - generic [ref=e396]:
+        - group "Gallery navigation" [ref=e399]:
+          - button "Previous slide" [ref=e400] [cursor=pointer]
+          - button "Next slide" [ref=e403] [cursor=pointer]
+        - generic [ref=e407]:
+          - generic [ref=e409]:
+            - img "Checkout the latest Jira feature launch" [ref=e411]
+            - generic [ref=e412]:
+              - generic [ref=e413]: Blog
+              - generic [ref=e414]: "Autumn release: Agents in Jira"
+              - 'link "Read now: Autumn release: Agents in Jira" [ref=e417] [cursor=pointer]':
+                - /url: /blog/development/jira-autumn-release
+                - generic [ref=e418]: Read now
+          - generic [ref=e424]:
+            - generic [ref=e425]: Video
+            - generic [ref=e426]: "Rovo at work: How context and agents move work forward"
+            - 'link "Watch now: Rovo at work: How context and agents move work forward" [ref=e429] [cursor=pointer]':
+              - /url: https://www.youtube.com/watch?v=nfD2uEgHQCk
+              - generic [ref=e430]: Watch now
+          - generic [ref=e436]:
+            - generic [ref=e437]: Report
+            - generic [ref=e438]: "How top teams avoid the AI fragmentation tax: State of Teams 2026 Report"
+            - 'link "Read report: How top teams avoid the AI fragmentation tax: State of Teams 2026 Report" [ref=e441] [cursor=pointer]':
+              - /url: /blog/state-of-teams-2026
+              - generic [ref=e442]: Read report
+          - generic [ref=e448]:
+            - generic [ref=e449]: Ebook
+            - generic [ref=e450]: "Inside the agentic enterprise: How Atlassian customers are transforming work right now"
+            - 'link "Read now: Inside the agentic enterprise: How Atlassian customers are transforming work right now" [ref=e453] [cursor=pointer]':
+              - /url: /whitepapers/agentic-enterprise-guide
+              - generic [ref=e454]: Read now
+          - generic [ref=e460]:
+            - generic [ref=e461]: Event
+            - generic [ref=e462]:
+              - generic [ref=e463]: May 6-7
+              - generic [ref=e466]: Anaheim, CA
+            - generic [ref=e469]: Catch the latest from Team '26
+            - 'link "Watch now: Catch the latest from Team ''26" [ref=e472] [cursor=pointer]':
+              - /url: https://events.atlassian.com/team/home
+              - generic [ref=e473]: Watch now
+          - generic [ref=e479]:
+            - generic [ref=e480]: Announcement
+            - generic [ref=e481]: "Inside Atlassian: AI thinking and product news"
+            - 'link "Read now: Inside Atlassian: AI thinking and product news" [ref=e484] [cursor=pointer]':
+              - /url: /blog
+              - generic [ref=e485]: Read now
+          - generic [ref=e491]:
+            - generic [ref=e492]: Podcast
+            - generic [ref=e493]: "Mike Cannon-Brookes on 20VC: SaaS in the AI era"
+            - 'link "Watch now: Mike Cannon-Brookes on 20VC: SaaS in the AI era" [ref=e496] [cursor=pointer]':
+              - /url: https://youtu.be/RdunfbobxaY?si=MpOdM6Z41YlAqx6d
+              - generic [ref=e497]: Watch now
+    - generic [ref=e506]:
+      - generic [ref=e508]:
+        - img "Teamwork Collection" [ref=e509]
+        - generic [ref=e512]:
+          - heading "Jira is better with docs and video" [level=3] [ref=e513]
+          - paragraph [ref=e514]: Jira, part of the Teamwork Collection, accelerates team collaboration and decision-making. Enhance Jira with Confluence for specs and context, Loom for async videos and AI notes, and Rovo to uncover team knowledge.
+      - generic [ref=e516]:
+        - paragraph [ref=e518]: Includes
+        - list [ref=e519]:
+          - listitem [ref=e520]:
+            - paragraph [ref=e524]: Jira
+          - listitem [ref=e525]:
+            - paragraph [ref=e529]: Confluence
+          - listitem [ref=e530]:
+            - paragraph [ref=e534]: Loom
+          - listitem [ref=e535]:
+            - paragraph [ref=e539]: Rovo
+      - generic [ref=e541]:
+        - link "Try them all free" [ref=e542] [cursor=pointer]:
+          - /url: /try/cloud/signup?bundle=teamwork-collection&edition=premium
+        - link "See pricing" [ref=e546] [cursor=pointer]:
+          - /url: /collections/teamwork/pricing
+    - generic [ref=e552]:
+      - heading [level=2] [ref=e553]:
+        - generic [ref=e554]:
+          - text: Ship faster with
+          - emphasis [ref=e555]: agents in Jira
+      - paragraph [ref=e559]: Get started for free – no credit card required.
+      - link "Get Jira free Ship faster with agents in Jira" [ref=e561] [cursor=pointer]:
+        - /url: /try/cloud/signup?bundle=jira-software
+        - text: Get Jira free
+  - contentinfo [ref=e563]:
+    - generic [ref=e564]:
+      - generic [ref=e566]:
+        - generic [ref=e567]:
+          - link "Atlassian logo" [ref=e569] [cursor=pointer]:
+            - /url: /
+          - list [ref=e574]:
+            - listitem [ref=e575]:
+              - link "Company" [ref=e577] [cursor=pointer]:
+                - /url: /company
+            - listitem [ref=e579]:
+              - link "Careers" [ref=e581] [cursor=pointer]:
+                - /url: /company/careers
+            - listitem [ref=e583]:
+              - link "Events" [ref=e585] [cursor=pointer]:
+                - /url: /company/events
+            - listitem [ref=e587]:
+              - link "Blogs" [ref=e589] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e591]:
+              - link "Investor Relations" [ref=e593] [cursor=pointer]:
+                - /url: https://investors.atlassian.com
+            - listitem [ref=e595]:
+              - link "Atlassian Foundation" [ref=e597] [cursor=pointer]:
+                - /url: https://www.atlassianfoundation.org/
+            - listitem [ref=e599]:
+              - link "Press kit" [ref=e601] [cursor=pointer]:
+                - /url: /company/news/press-kit
+            - listitem [ref=e603]:
+              - link "Contact us" [ref=e605] [cursor=pointer]:
+                - /url: /company/contact
+        - generic [ref=e607]:
+          - heading "Products" [level=2] [ref=e609]
+          - list [ref=e610]:
+            - listitem [ref=e611]:
+              - link "Rovo" [ref=e613] [cursor=pointer]:
+                - /url: /rovo
+            - listitem [ref=e615]:
+              - link "Jira" [ref=e617] [cursor=pointer]:
+                - /url: /software/jira
+            - listitem [ref=e619]:
+              - link "Jira Align" [ref=e621] [cursor=pointer]:
+                - /url: /software/jira/align
+            - listitem [ref=e623]:
+              - link "Jira Service Management" [ref=e625] [cursor=pointer]:
+                - /url: /software/jira/service-management
+            - listitem [ref=e627]:
+              - link "Confluence" [ref=e629] [cursor=pointer]:
+                - /url: /software/confluence
+            - listitem [ref=e631]:
+              - link "Loom" [ref=e633] [cursor=pointer]:
+                - /url: /software/loom
+            - listitem [ref=e635]:
+              - link "Trello" [ref=e637] [cursor=pointer]:
+                - /url: https://trello.com/home
+            - listitem [ref=e639]:
+              - link "Bitbucket" [ref=e641] [cursor=pointer]:
+                - /url: /software/bitbucket
+          - link "See all products" [ref=e645] [cursor=pointer]:
+            - /url: /software
+        - generic [ref=e649]:
+          - heading "Resources" [level=2] [ref=e651]
+          - list [ref=e652]:
+            - listitem [ref=e653]:
+              - link "Technical support" [ref=e655] [cursor=pointer]:
+                - /url: https://support.atlassian.com/
+            - listitem [ref=e657]:
+              - link "Purchasing & licensing" [ref=e659] [cursor=pointer]:
+                - /url: /licensing/purchase-licensing
+            - listitem [ref=e661]:
+              - link "Templates" [ref=e663] [cursor=pointer]:
+                - /url: /templates
+            - listitem [ref=e665]:
+              - link "Atlassian Community" [ref=e667] [cursor=pointer]:
+                - /url: https://community.atlassian.com/
+            - listitem [ref=e669]:
+              - link "Knowledge base" [ref=e671] [cursor=pointer]:
+                - /url: https://confluence.atlassian.com/kb
+            - listitem [ref=e673]:
+              - link "Marketplace" [ref=e675] [cursor=pointer]:
+                - /url: https://marketplace.atlassian.com/
+            - listitem [ref=e677]:
+              - link "My account" [ref=e679] [cursor=pointer]:
+                - /url: https://my.atlassian.com/products/index
+          - link "Create support ticket" [ref=e683] [cursor=pointer]:
+            - /url: https://support.atlassian.com/contact/
+        - generic [ref=e687]:
+          - heading "Learn" [level=2] [ref=e689]
+          - list [ref=e690]:
+            - listitem [ref=e691]:
+              - link "Partners" [ref=e693] [cursor=pointer]:
+                - /url: /partners
+            - listitem [ref=e695]:
+              - link "Training & certification" [ref=e697] [cursor=pointer]:
+                - /url: /university
+            - listitem [ref=e699]:
+              - link "Documentation" [ref=e701] [cursor=pointer]:
+                - /url: https://confluence.atlassian.com/display/ALLDOC/Atlassian+Documentation
+            - listitem [ref=e703]:
+              - link "Developer resources" [ref=e705] [cursor=pointer]:
+                - /url: /developers
+            - listitem [ref=e707]:
+              - link "Enterprise services" [ref=e709] [cursor=pointer]:
+                - /url: /enterprise/services
+          - link "See all resources" [ref=e713] [cursor=pointer]:
+            - /url: /resources
+      - generic [ref=e717]:
+        - generic [ref=e718]: Copyright © 2026 Atlassian
+        - generic [ref=e719]:
+          - list [ref=e720]:
+            - listitem [ref=e721]:
+              - link "Privacy policy" [ref=e723] [cursor=pointer]:
+                - /url: /legal/privacy-policy
+            - listitem [ref=e725]:
+              - link "Notice at Collection" [ref=e726] [cursor=pointer]:
+                - /url: /legal/privacy-policy#additional-disclosures-for-ca-residents
+            - listitem [ref=e728]:
+              - link "Terms" [ref=e730] [cursor=pointer]:
+                - /url: /legal/cloud-terms-of-service
+            - listitem [ref=e732]:
+              - link "Trust Center" [ref=e734] [cursor=pointer]:
+                - /url: /trust
+            - listitem [ref=e736]:
+              - link "Impressum" [ref=e738] [cursor=pointer]:
+                - /url: /legal/impressum
+          - generic [ref=e740] [cursor=pointer]:
+            - generic [ref=e749]: English
+            - generic [aria-hidden] [ref=e750]: ▾

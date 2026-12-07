@@ -30,7 +30,7 @@ test('Assignment test', async ({ page }) => {
 
     console.log('Registered Email:', email);
 
-    await page.getByRole('button', { name: 'Login' }).click();
+    await page.getByRole('button', { name: 'Login', exact: true }).click();
 
     await page.getByRole('textbox', { name: 'email@example.com' }).fill(email);
     await page.getByPlaceholder('enter your passsword').fill('Test@123');

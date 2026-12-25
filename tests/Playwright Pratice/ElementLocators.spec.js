@@ -1,11 +1,12 @@
 import {test , expect } from "playwright/test";
 
 
-test('Element Locators',async ({page}) => 
+test('test detect language',async ({page}) => 
 {
 
-    await page.goto('https://sdetqa.vercel.app/pw-locators-demo-app');
-
+    await page.goto('translate.google.com');
+    await page.locator('.rm1UF dHeVVb UnxENd').fill("Hello World")
+     
 }
 
 )

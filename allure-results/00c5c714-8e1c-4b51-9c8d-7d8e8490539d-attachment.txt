@@ -1,4 +1,0 @@
-Internet Explorer
-System
-Chrome
-Version of Chrome is: 1.2%

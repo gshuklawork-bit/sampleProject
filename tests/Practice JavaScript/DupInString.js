@@ -1,4 +1,4 @@
-let str = 'Gaurav'
+let str = 'akshaykumar'
 let len = str.length
 
 for (let i = 0; i < len; i++) {

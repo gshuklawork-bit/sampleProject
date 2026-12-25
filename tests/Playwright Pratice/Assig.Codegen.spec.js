@@ -17,4 +17,5 @@ test('logs in and adds the first product to the cart', async ({ page }) => {
   const addToCartButton = page.getByRole('button', { name: /Add To Cart/i }).first();
   await expect(addToCartButton).toBeVisible();
   await addToCartButton.click();
+  await expect(page.getByText('Product Added To Cart')).toBeVisible();
 });
